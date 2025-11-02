@@ -1,0 +1,342 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background-color: #f3fcf7;
+  width: 100%;
+  height: 650px;
+}
+/* nav start area */
+.manu-area {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 10px;
+  background-color: #f3fcf7;
+}
+.logo {
+  margin-left: 100px;
+  color: #06c167;
+}
+
+.manu-bar ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-right: 50px;
+  padding: 20px;
+}
+
+.manu-bar ul li {
+  margin-right: 20px;
+  font-size: 20px;
+}
+
+.manu-bar ul li a {
+  text-decoration: none;
+  color: black;
+}
+
+/* nav end area */
+
+.hero-part {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+}
+.continer-left {
+  margin-left: 100px;
+}
+.continer-left h2 {
+  font-size: 80px;
+}
+.continer-left p {
+  color: #1d1d1fbf;
+  margin-top: 10px;
+}
+button {
+  background-color: #06c167;
+  padding: 20px 30px;
+  color: white;
+  margin-top: 30px;
+  font-size: 15px;
+}
+
+button i {
+  margin-left: 15px;
+}
+
+.continer-right {
+  margin-right: 100px;
+  position: relative;
+  width: 650px;
+}
+.star-area {
+  background-color: white;
+  border-radius: 30px;
+  padding: 20px 30px;
+  width: 200px;
+  position: absolute;
+  top: 250px;
+  left: 50px;
+}
+.cooking-woman {
+  width: 468px;
+  margin-left: 150px;
+}
+.dot-bg {
+  position: absolute;
+  bottom: 0;
+  right: 35px;
+}
+.quality-area {
+  position: absolute;
+  background-color: white;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 8px;
+  right: 0;
+  top: 30%;
+}
+.quality-area img {
+  border-radius: 50%;
+  width: 40px;
+}
+
+.icon-part {
+  margin-left: 100px;
+}
+
+.icon-area {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 250px;
+  border-top: 2px solid #707070;
+  border-bottom: 2px solid #707070;
+  padding: 40px;
+}
+
+.icon-area i {
+  color: #06c167;
+  font-size: 30px;
+  padding: 20px;
+  background-color: #f3fcf7;
+  display: inline-block;
+}
+.shipping {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.icon-area p {
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+
+.benefit-part {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 100px;
+  margin-right: 200px;
+  margin-top: 50px;
+}
+
+.benefit-part img {
+  width: 445px;
+  height: 513px;
+  background-color: #f3fafb;
+  padding: 0px 30px 50px 30px;
+}
+.benefit-container {
+  margin-top: 60px;
+  background-image: url("./images/Polcadot2.png");
+  background-repeat: no-repeat;
+  width: 525px;
+  background-position-y: 30px;
+}
+
+.benefit-container h2 {
+  font-size: 60px;
+  margin-bottom: 30px;
+  margin-top: 0px;
+  margin-left: 40px;
+}
+.benefit-container p {
+  margin-left: 40px;
+}
+.benefit-container i {
+  color: #06c167;
+  margin-right: 10px;
+}
+.food-featback {
+  display: flex;
+  justify-content: space-between;
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 100px;
+}
+.food-featback img {
+  width: 445px;
+  height: 513px;
+  background-color: #f3fafb;
+  padding: 0px 0px 50px 30px;
+}
+.food-featback-left {
+  margin-top: 100px;
+}
+.food-featback-left h2 {
+  font-size: 70px;
+}
+.rating-area {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 80px;
+  margin-bottom: 30px;
+}
+h3 {
+  color: #06c167;
+  font-size: 40px;
+}
+.food-view-area {
+  margin-left: 100px;
+  margin-right: 100px;
+  margin-top: 100px;
+}
+.food-view-head {
+  text-align: center;
+  margin-bottom: 80px;
+}
+.food-view-head h2 {
+  font-size: 50px;
+}
+.food-view {
+  display: grid;
+  grid-template-columns: 290px 290px 290px 290px;
+  grid-template-rows: 290px 290px 290px 290px;
+  height: 580px;
+  background-color: #f3fcf7;
+  width: 1160px;
+}
+.food-view img {
+  width: 290px;
+  height: 290px;
+}
+.food-view-para {
+  padding: 20px;
+  margin-top: 10px;
+  margin-left: 20px;
+}
+.food-view-para {
+  font-size: 20px;
+}
+.food-view-para button {
+  background-color: #e6f9f0;
+  color: #06c167;
+  padding: 10px 20px;
+  border: none;
+}
+.popuiar-food-area {
+  margin: 100px 100px 100px 100px;
+}
+.price-area {
+  display: grid;
+  grid-template-columns: 270px 270px 270px 270px;
+  height: 445px;
+  gap: 27px;
+}
+.price-area-container {
+  border: 2px solid #76767540;
+  padding: 40px;
+}
+.price-area-container img {
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+}
+.price-area-container > i {
+  color: #06c167;
+  margin-top: 10px;
+  position: relative;
+  left: 37px;
+}
+.price-area-container h3 {
+  font-size: 22px;
+  color: black;
+  text-align: center;
+  margin-top: 20px;
+}
+.price-area-container p {
+  text-align: center;
+  margin-top: 20px;
+}
+.price-area-container button {
+  color: #06c167;
+  border: 2px solid #06c167;
+  background-color: white;
+  padding: 20px 40px;
+}
+.food-item {
+  background-image: linear-gradient(rgba(0, 0, 0, 0.336)),
+    url(./images/4734847b5bd31c1a9cdcd022e9265cf12aca7e6b.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1170px;
+  height: 459px;
+  margin-left: 100px;
+  margin-right: 100px;
+  text-align: center;
+  margin-bottom: 100px;
+}
+.para {
+  padding: 100px;
+}
+.para h2 {
+  font-size: 60px;
+  color: white;
+}
+
+.footer-main-area {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  margin-left: 100px;
+  margin-right: 100px;
+}
+h4 {
+  font-size: 25px;
+  margin-bottom: 10px;
+}
+.footer-first-area i {
+  margin-right: 10px;
+}
+.footer-first-area h2 {
+  margin-bottom: 40px;
+  color: #06c167;
+  font-size: 30px;
+}
+.footer-first-area p {
+  margin-bottom: 20px;
+}
+.footer-fourth-area button {
+  padding: 10px 20px;
+  border: none;
+}
+.footer-fourth-area p {
+  margin-top: 30px;
+}
+.footer-fourth-area input {
+  padding: 10px 20px;
+  border: 2px solid rgb(156, 134, 255);
+}
+.footer-end-area h5 {
+  text-align: center;
+  font-size: 20px;
+  margin-top: 100px;
+  margin-bottom: 40px;
+}
